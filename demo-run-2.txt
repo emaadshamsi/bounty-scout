@@ -1,0 +1,19 @@
+I have successfully completed the task.
+
+1.  I scouted fresh funded bounties using `gh search issues`.
+2.  I applied the logic from the `bounty-triage` skill (executed via `execute_code`) to score the bounties.
+3.  I appended the following new "maybe" bounties to `/Users/emaadshamsi/Documents/00_C_Work/Money_Maker/experiments/hermes-challenge/bounty-scout/shortlist.md` under a "## Run 2 additions" heading:
+
+```
+## Run 2 additions
+
+| Rank | Title | Verdict | Est. Payout | Reason |
+|---|---|---|---|---|
+| 1 | [PAID BOUNTY - $750] Email Threads API | maybe | $750.00 | Clear cash payout stated in title., No explicit AI mention, generally permissive., Moderate scope, potentially requires some context., Might be less saturated (help wanted/good first issue/bounties repo)., Good stack fit (Python/JS/TS/Go)., Payout path unclear., Decent balance (inferred). |
+| 2 | [PAID BOUNTY - $440] Messenger Group Chat Poll Creation & Voting UI | maybe | $440.00 | Clear cash payout stated in title., No explicit AI mention, generally permissive., Moderate scope, potentially requires some context., Might be less saturated (help wanted/good first issue/bounties repo)., Good stack fit (Python/JS/TS/Go)., Payout path unclear., Decent balance (inferred). |
+| 3 | [5000 MRG] Build public test-mode Publish Settings for database-backed integration keys | maybe | 5000-MRG | Token funding mentioned., No explicit AI mention, generally permissive., Moderate scope, potentially requires some context., Might be less saturated (help wanted/good first issue/bounties repo)., Likely good stack fit (frontend/UI)., Payment likely tied to PR merge/verification., Dollars-vs-effort unclear. |
+```
+
+4.  I improved the `bounty-triage` skill by updating its `SKILL.md` documentation to reflect the following refinements in the scoring logic:
+    *   **Funded (non-zero cash attached)?** The description for score "2" was updated to: "Clear cash payout explicitly stated (now robustly parsed from title, including decimals)." This reflects the improved regex for dollar amount extraction.
+    *   **Dollars-vs-effort?** The description for score "2" was updated to: "High payout for what appears to be a manageable effort (scoring now includes type check for numerical estimated dollar amount)." This clarifies the more robust numerical comparison for this criterion.
