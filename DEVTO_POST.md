@@ -1,6 +1,6 @@
 ---
 title: "Bounty Scout: I gave Hermes the job of finding work that pays — and it wrote its own skill to do it"
-published: false
+published: true
 tags: hermesagentchallenge, devchallenge, agents, opensource
 cover_image:
 ---
@@ -64,15 +64,14 @@ The whole two-run demo cost about **$0.25** in inference.
 
 ## Demo
 
+![Bounty Scout demo: Hermes lists the bounty-triage skill it wrote, ranks real GitHub bounties pursue/maybe/avoid, then shows the line it improved in its own skill on run 2](https://raw.githubusercontent.com/emaadshamsi/bounty-scout/main/demo.gif)
+
 `demo-run-2.txt` in the repo is the raw run-2 transcript (skill reuse + the
 self-edit). `SKILL.bounty-triage.md` is the skill Hermes authored and then improved.
 
-> 🔁 Replace this section with a short screen recording / GIF of `./scout.sh`
-> before publishing.
-
 ## Code
 
-👉 **Repo:** `<REPO_URL>`  *(set on publish)*
+👉 **Repo:** https://github.com/emaadshamsi/bounty-scout
 
 ```bash
 # prereqs: uv, gh (authenticated), OPENROUTER_API_KEY
